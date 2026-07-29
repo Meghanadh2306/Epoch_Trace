@@ -74,22 +74,22 @@ const Contact = () => {
               <div className="contact-item">
                 <div className="contact-icon"><MapPin size={20} /></div>
                 <div>
-                  <h5>Head Office</h5>
-                  <p>123 AI Park, Innovation Street<br />Bangalore, India - 560001</p>
+                  <h5>Registered Office</h5>
+                  <p>3-29/1 Gandhi Nagar, Parvathapur, Medipally (PO MO)<br />Medchal District, Telangana 500098</p>
                 </div>
               </div>
               <div className="contact-item">
                 <div className="contact-icon"><Mail size={20} /></div>
                 <div>
                   <h5>Email</h5>
-                  <p>info@epochtrace.com</p>
+                  <p>info@epochtrace.in</p>
                 </div>
               </div>
               <div className="contact-item">
                 <div className="contact-icon"><Phone size={20} /></div>
                 <div>
                   <h5>Phone</h5>
-                  <p>+91 98765 43210</p>
+                  <p>7095544332</p>
                 </div>
               </div>
               <div className="contact-item">
@@ -211,7 +211,7 @@ const Contact = () => {
         
         <div className="footer-bottom">
           <div className="container bottom-content">
-            <p className="text-secondary">&copy; 2026 EPOCHTRACE LABS, INC. ALL RIGHTS RESERVED.</p>
+            <p className="text-secondary">&copy; 2026 EPOCHTRACE PRIVATE LIMITED. ALL RIGHTS RESERVED.</p>
             <div className="bottom-links text-secondary">
               <a href="#">Privacy</a>
               <a href="#">Terms</a>

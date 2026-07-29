@@ -62,7 +62,7 @@ About EpochTrace: We are an AI data services and language technology company. We
 Services: AI Data Annotation, NLP Services, Audio Services, Computer Vision, Translation & Localization, AI Consulting, SaaS & Software, and BPO & KPO.
 Industries: Healthcare, Finance, Retail, Automotive, Agriculture, Manufacturing, Government, Education, Logistics, and Technology.
 Process (7 steps): 1) Consultation, 2) Requirement Analysis, 3) Data Collection, 4) Annotation by experts, 5) Quality Assurance, 6) Making it AI Model Ready, 7) Secure Delivery.
-Contact: email info@epochtrace.com, phone +91 98765 43210, office 123 AI Park, Innovation Street, Bangalore, India - 560001.
+Contact: email info@epochtrace.in, phone 7095544332, office 3-29/1 Gandhi Nagar, Parvathapur, Medipally (PO MO), Medchal District, Telangana 500098.
 Pricing: Highly customizable based on project scope. Customers should contact us for a custom quote.
 
 IMPORTANT RULES FOR YOUR REPLIES:
