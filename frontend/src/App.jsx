@@ -1,39 +1,40 @@
-import React from 'react';
-import Navbar from './components/Navbar';
-import Hero from './components/Hero';
-import About from './components/About';
-import Services from './components/Services';
-import Industries from './components/Industries';
-import Process from './components/Process';
-import Contact from './components/Contact';
-import Chatbot from './components/Chatbot';
+import React, { useState } from 'react';
+import { ErrorBoundary } from './components/common/ErrorBoundary/ErrorBoundary.jsx';
+import { ChatProvider } from './context/ChatContext.jsx';
+import { Navbar } from './components/layout/Navbar/Navbar.jsx';
+import { Footer } from './components/layout/Footer/Footer.jsx';
+import { Hero } from './components/sections/Hero/Hero.jsx';
+import { About } from './components/sections/About/About.jsx';
+import { Services } from './components/sections/Services/Services.jsx';
+import { Industries } from './components/sections/Industries/Industries.jsx';
+import { Process } from './components/sections/Process/Process.jsx';
+import { Contact } from './components/sections/Contact/Contact.jsx';
+import { Chatbot } from './components/sections/Chatbot/Chatbot.jsx';
 
 function App() {
+  const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+
   return (
-    <div className="app-container">
-      <Navbar />
-      <div id="home">
-        <Hero />
-      </div>
-      <div id="about">
-        <About />
-      </div>
-      <div id="services">
-        <Services />
-      </div>
-      <div id="industries">
-        <Industries />
-      </div>
-      <div id="process">
-        <Process />
-      </div>
-      <div id="contact">
-        <Contact />
-      </div>
-      
-      {/* Global AI Chatbot */}
-      <Chatbot />
-    </div>
+    <ErrorBoundary>
+      <ChatProvider>
+        <div className="app-container">
+          <a href="#main-content" className="skip-link">
+            Skip to main content
+          </a>
+          <Navbar onDrawerChange={setMobileMenuOpen} />
+          <main id="main-content">
+            <Hero />
+            <About />
+            <Services />
+            <Industries />
+            <Process />
+            <Contact />
+          </main>
+          <Footer />
+          <Chatbot hiddenByMenu={mobileMenuOpen} />
+        </div>
+      </ChatProvider>
+    </ErrorBoundary>
   );
 }
 

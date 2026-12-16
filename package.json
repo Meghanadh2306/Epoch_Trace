@@ -1,7 +1,16 @@
 {
   "name": "epochtrace-root",
   "private": true,
+  "engines": {
+    "node": ">=20.19.0"
+  },
   "scripts": {
-    "build": "cd frontend && npm install && npm run build"
+    "build": "cd frontend && npm ci && npm run build",
+    "lint": "cd frontend && npm run lint",
+    "test:backend": "cd backend && npm run test:coverage",
+    "test:frontend": "cd frontend && npm run test:coverage",
+    "test": "npm run test:backend && npm run test:frontend",
+    "dev:frontend": "cd frontend && npm run dev",
+    "dev:backend": "cd backend && npm start"
   }
 }
